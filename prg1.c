@@ -1,10 +1,8 @@
 #include <stdio.h>
 int main() {
-  int base, height;
-  printf("Enter a base :");
-  scanf("%d", &base);
-  printf("Enter a height :");
-  scanf("%d", &height);
-  printf("area of Triangle:%d", base * height);
+  float radius;
+  printf("Enter a radius:");
+  scanf("%f", &radius);
+  printf("Area of circle:%f", 3.14 * radius * radius);
   return 0;
 }
