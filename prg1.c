@@ -3,10 +3,8 @@ int main() {
   int n;
   printf("Enter a number :");
   scanf("%d", &n);
-  int fact = 1;
-  for (int i = 1; i <= n; i++) {
-    fact = fact * i;
+  for (int i = 10; i >= n; i--) {
+    printf("%d \n", n * i);
   }
-  printf("final factorial is %d", fact);
   return 0;
 }
