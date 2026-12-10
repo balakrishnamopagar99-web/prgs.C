@@ -1,8 +1,10 @@
 #include <stdio.h>
 int main() {
-  float radius;
-  printf("Enter a radius:");
-  scanf("%f", &radius);
-  printf("Area of circle:%f", 3.14 * radius * radius);
+  int n;
+  printf("Enter a number :");
+  scanf("%d", &n);
+  for (int i = 10; i >= 1; i--) {
+    printf("%d \n", n * i);
+  }
   return 0;
 }
