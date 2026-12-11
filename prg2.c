@@ -2,11 +2,11 @@
 int main() {
   int n;
   printf("Enter a number :");
-  scanf("%d \n", &n);
-  int i = 0;
-  while (i <= n) {
-    printf("%d \n", i);
-    i++;
+  scanf("%d ", &n);
+  if (n % 2 == 0) {
+    printf("it is even number");
+  } else {
+    printf("It is odd number");
   }
   return 0;
 }
