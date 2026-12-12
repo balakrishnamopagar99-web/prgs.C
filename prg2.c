@@ -1,14 +1,14 @@
 #include <stdio.h>
 int main() {
-  int marks;
-  printf("Enter a  marks:");
-  scanf("%d", &marks);
-  if (marks >= 0 && marks <= 30) {
-    printf("FAIL \n");
-  } else if (marks > 30 && marks <= 100) {
-    printf("PASS \n");
-  } else {
-    printf("Wrong marks");
-  }
+  int n;
+  do {
+    printf("Enter a number:");
+    scanf("%d \n", &n);
+    printf("%d \n", n);
+    if (n % 2 == 0) {
+      break;
+    }
+  } while (1);
+  printf("enter a odd number");
   return 0;
 }
