@@ -1,14 +1,12 @@
 #include <stdio.h>
 int main() {
   int n;
-  do {
-    printf("Enter a number:");
-    scanf("%d \n", &n);
-    printf("%d \n", n);
-    if (n % 2 == 0) {
-      break;
-    }
-  } while (1);
-  printf("enter a odd number");
+  printf("Enter a number:");
+  scanf("%d \n", &n);
+  int i = 0;
+  while (i <= n) {
+    printf("%d \n", i);
+    i++;
+  }
   return 0;
 }
