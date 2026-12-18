@@ -1,10 +1,11 @@
 #include <stdio.h>
 int main() {
-  int n;
-  printf("Enter a number :");
-  scanf("%d \n", &n);
-  for (int i = 10; i >= 1; i--) {
-    printf("%d \n", n * i);
-  }
+  int a, b;
+  printf("Enter a:");
+  scanf("%d\n", &a);
+  printf("Enter b:");
+  scanf("%d\n", &b);
+  int sum = a + b;
+  printf("Sum is %d \n", sum);
   return 0;
 }
