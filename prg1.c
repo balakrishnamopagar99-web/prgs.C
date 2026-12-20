@@ -2,7 +2,7 @@
 int main() {
   int age;
   printf("Enter a age :");
-  scanf("%d \n", &age);
+  scanf("%d", &age);
   if (age >= 18) {
     printf("Eligible to vote \n");
     printf("Adult \n");
