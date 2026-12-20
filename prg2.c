@@ -1,11 +1,12 @@
 #include <stdio.h>
 int main() {
-  for (int i = 0; i <= 5; i++) {
-    if (i == 3) {
-      break;
-    }
-    printf("%d \n", i);
+  int n;
+  printf("Enter a number :");
+  scanf("%d", &n);
+  int fact = 1;
+  for (int i = 0; i <= n; i++) {
+    fact = fact + i;
   }
-  printf("end");
+  printf("Final factorial is %d", fact);
   return 0;
 }
