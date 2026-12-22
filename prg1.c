@@ -1,14 +1,12 @@
 #include <stdio.h>
 int main() {
-  int age;
-  printf("Enter a age :");
-  scanf("%d", &age);
-  if (age >= 18) {
-    printf("Eligible to vote \n");
-    printf("Adult \n");
-    printf("Eligible to drive");
+  int n;
+  printf("Enter a nummber :");
+  scanf("%d", &n);
+  if (n % 2 == 0) {
+    printf("The number is even ");
   } else {
-    printf("because he/she child");
+    printf("The number is odd ");
   }
   return 0;
 }
