@@ -1,12 +1,10 @@
 #include <stdio.h>
 int main() {
   int n;
-  printf("Enter a nummber :");
+  printf("Enter a number:");
   scanf("%d", &n);
-  if (n % 2 == 0) {
-    printf("The number is even ");
-  } else {
-    printf("The number is odd ");
+  for (int i = 10; i >= 1; i--) {
+    printf("%d\n", n * i);
   }
   return 0;
 }
